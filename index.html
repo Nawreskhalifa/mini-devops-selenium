@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini App</title>
+</head>
+<body>
+    <h1>Login</h1>
+    <form>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button id="loginBtn" type="button" onclick="login()">Login</button>
+    </form>
+
+    <p id="message"></p>
+
+    <script>
+        function login() {
+            let user = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+
+            if (user === "admin" && pass === "1234") {
+                document.getElementById("message").innerHTML = "Login success!";
+            } else {
+                document.getElementById("message").innerHTML = "Login failed!";
+            }
+        }
+    </script>
+</body>
+</html>
